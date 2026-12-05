@@ -1,6 +1,6 @@
 #!/bin/bash
 
-PERSON1=Man
+PERSON1=San
 PERSON2=Afr
 
 echo " Man :Hi $PERSON2 "
